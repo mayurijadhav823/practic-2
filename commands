@@ -1,0 +1,25 @@
+ cd my
+    2  git clone https://github.com/LondheShubham153/python-for-devops.git
+    3  ls
+    4  cd
+    5  cd python-for-devops
+    6  cd demo
+    7  mkdir demo
+    8  cd demo/
+    9  git clone https://github.com/LondheShubham153/python-for-devops.git
+   10  ls
+   11  cd python-for-devops
+   12  ls
+   13  history
+   14  git status
+   15  cd ..
+   16  cd .
+   17  cd ..
+   18  cd text
+   19  cd test/
+   20  ls
+   21  cd my/
+   22  git status
+   23  git add python-for-devops
+   24  git rm  --cached python-for-devops
+   25  history
